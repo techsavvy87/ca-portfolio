@@ -15,7 +15,6 @@ tsconfig.tsbuildinfo
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -27,3 +26,4 @@ yarn-error.log*
 .vercel
 yarn.lock
 Profile.pdf
+config.bat
